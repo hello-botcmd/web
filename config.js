@@ -3,10 +3,10 @@ window.VLR_CONFIG = {
   memberCount: null, // e.g. 1250, or leave null to show "—"
   links: {
     telegram: "https://t.me/your_community",
-    bot: "https://t.me/your_vlr_bot",
-    session: "https://t.me/your_session_bot",
-    giveaway: "https://t.me/your_giveaway_bot",
-    voting: "https://t.me/your_voting_bot",
+    escrow: "https://t.me/vlrescrowbot",
+    converter: "https://t.me/vlrconvbot",
+    vote: "https://t.me/vlrvotebot",
+    help: "https://t.me/vlrhelpbot",
     announcements: "https://t.me/your_announcement_channel",
     premium: "https://t.me/your_support",
     support: "https://t.me/your_support",
