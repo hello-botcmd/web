@@ -66,12 +66,23 @@
 
     <section class="section-wrap section-block" id="ecosystem">
       <div class="section-heading"><div><span class="eyebrow">02 / THE ECOSYSTEM</span><h2>Tools that make<br><span class="gradient-text">things happen.</span></h2></div><p>Meet the VLR bot lineup. Open a bot to explore its features and get started on Telegram.</p></div>
-      <div class="service-grid">
-        <article class="glass service-card"><div class="service-top"><span class="service-icon violet">⌘</span><span class="service-tag">COMMUNITY</span></div><h3>VLR Bot</h3><p>Community utility and management features in one convenient Telegram bot.</p><a data-link="bot" href="https://t.me/your_vlr_bot" target="_blank" rel="noreferrer" class="card-link">Open bot <span>↗</span></a></article>
-        <article class="glass service-card"><div class="service-top"><span class="service-icon blue">◉</span><span class="service-tag">SESSION TOOLS</span></div><h3>VLR Session Bot</h3><p>Tools for managing Telegram sessions and checking account-related session details.</p><a data-link="session" href="https://t.me/your_session_bot" target="_blank" rel="noreferrer" class="card-link">Open bot <span>↗</span></a></article>
-        <article class="glass service-card"><div class="service-top"><span class="service-icon pink">✦</span><span class="service-tag">GIVEAWAYS</span></div><h3>VLR Giveaway Bot</h3><p>Run and manage community giveaways with a streamlined Telegram experience.</p><a data-link="giveaway" href="https://t.me/your_giveaway_bot" target="_blank" rel="noreferrer" class="card-link">Open bot <span>↗</span></a></article>
-        <article class="glass service-card"><div class="service-top"><span class="service-icon cyan">◇</span><span class="service-tag">VOTING</span></div><h3>VLR Voting Bot</h3><p>Bring community decisions and polls into a simple, accessible voting flow.</p><a data-link="voting" href="https://t.me/your_voting_bot" target="_blank" rel="noreferrer" class="card-link">Open bot <span>↗</span></a></article>
-      </div>
+      <div class="bot-tabs"><button type="button" class="bot-tab" aria-pressed="true" data-bot="escrow">Escrow Bot</button><button type="button" class="bot-tab" aria-pressed="false" data-bot="converter">Converter Bot</button><button type="button" class="bot-tab" aria-pressed="false" data-bot="vote">Vote & Giveaway Bot</button><button type="button" class="bot-tab" aria-pressed="false" data-bot="help">Help Bot</button></div>
+        <article class="glass bot-panel" id="bot-escrow">
+          <div><h3>Escrow Bot</h3><p>Create deals in INR, crypto or TON, with the bot and an admin as the middle step.</p><a class="button button-primary" data-link="escrow" href="https://t.me/vlrescrowbot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
+          <div class="bot-demo"><small>EXAMPLE</small><ul><li>Deal amount entered</li><li>Buyer and seller confirm</li><li>Release status shown</li></ul></div>
+        </article>
+        <article class="glass bot-panel" id="bot-converter" hidden>
+          <div><h3>Converter Bot</h3><p>Converts amounts sent in private chats or groups, and detects them automatically.</p><a class="button button-primary" data-link="converter" href="https://t.me/vlrconvbot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
+          <div class="bot-demo"><small>EXAMPLE</small><ul><li>500rs · 1gram · 10 ton</li><li>2 eth to btc</li><li>50 stars</li></ul></div>
+        </article>
+        <article class="glass bot-panel" id="bot-vote" hidden>
+          <div><h3>Vote & Giveaway Bot</h3><p>Create vote posts and giveaways, and view them under My Giveaways.</p><a class="button button-primary" data-link="vote" href="https://t.me/vlrvotebot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
+          <div class="bot-demo"><small>EXAMPLE</small><ul><li>New Giveaway</li><li>Entries collected</li><li>Winner selected</li></ul></div>
+        </article>
+        <article class="glass bot-panel" id="bot-help" hidden>
+          <div><h3>Help Bot</h3><p>Raise a ticket and talk to admins.</p><a class="button button-primary" data-link="help" href="https://t.me/vlrhelpbot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
+          <div class="bot-demo"><small>EXAMPLE</small><ul><li>Ticket created</li><li>Admin replies</li><li>Ticket resolved</li></ul></div>
+        </article>
     </section>
 
     <section class="section-wrap section-block" id="updates">
