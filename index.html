@@ -1,139 +1,595 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080914">
-  <meta name="description" content="VLR Network — a digital community built around innovation, tools and connection.">
-  <title>VLR NETWORK — A Digital Ecosystem</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b0e">
+<meta name="description" content="VLR Network — Telegram tools, protected deals and community infrastructure.">
+
+<title>VLR NETWORK — Move value without permission</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-  <div class="grid-glow"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="VLR Network home">
-      <span class="brand-mark">V</span><span>VLR<span class="brand-muted"> NETWORK</span></span>
-    </a>
-    <button class="menu-toggle glass" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav-links" id="nav">
-      <a href="#about">About</a><a href="#ecosystem">Ecosystem</a><a href="#updates">Updates</a>
-      <a href="#team">Our team</a><a href="#faq">FAQ</a><a class="nav-cta" href="#join">Join VLR <span>↗</span></a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="live-dot"></span> COMMUNITY • TECHNOLOGY • INNOVATION</div>
-        <h1>MORE THAN A<br>COMMUNITY<span class="gradient-text">.</span><br><span class="outline-text">A DIGITAL</span><br><span class="gradient-text">ECOSYSTEM.</span></h1>
-        <p class="hero-lede">A place to connect, discover and build. Explore the VLR ecosystem — a growing network of people, tools and ideas.</p>
-        <div class="hero-actions" id="join">
-          <a class="button button-primary" data-link="telegram" href="https://t.me/your_community" target="_blank" rel="noreferrer">Join the community <span>↗</span></a>
-          <a class="button button-ghost" href="#ecosystem">Explore ecosystem <span>↓</span></a>
-        </div>
-        <div class="hero-proof"><div class="avatar-stack"><i>V</i><i>L</i><i>R</i></div><span>Built around people.<b> Powered by ideas.</b></span></div>
-      </div>
-      <div class="hero-art" aria-label="Abstract glowing VLR network artwork">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-        <div class="core-glow"></div><div class="core-logo">V<span>LR</span><small>NETWORK</small></div>
-        <span class="float-chip chip-top">◈ &nbsp; CONNECT</span><span class="float-chip chip-right">✦ &nbsp; CREATE</span><span class="float-chip chip-bottom">⌘ &nbsp; BUILD</span>
-        <span class="spark spark-one"></span><span class="spark spark-two"></span><span class="spark spark-three"></span>
-      </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>EST. <b>VLR NETWORK</b></span></div>
-    </section>
+<div class="noise"></div>
+<div class="ambient a1"></div>
+<div class="ambient a2"></div>
 
-    <section class="stats section-wrap" aria-label="Community statistics">
-      <div class="stat-card glass"><span class="stat-icon">◎</span><strong data-stat="members">—</strong><small>COMMUNITY MEMBERS</small></div>
-      <div class="stat-card glass"><span class="stat-icon">⌘</span><strong data-stat="bots">4</strong><small>COMMUNITY BOTS</small></div>
-      <div class="stat-card glass"><span class="stat-icon">↗</span><strong>24/7</strong><small>TOOLS & COMMUNITY</small></div>
-      <div class="stat-card glass"><span class="stat-icon">✦</span><strong>∞</strong><small>ROOM TO BUILD</small></div>
-      <p class="micro-note">Member count can be connected to a live Telegram data source later.</p>
-    </section>
+<header class="topbar">
 
-    <section class="section-wrap section-block" id="about">
-      <div class="section-heading"><div><span class="eyebrow">01 / THE NETWORK</span><h2>Built on connection.<br><span class="gradient-text">Driven by possibility.</span></h2></div><p>VLR Network brings community and useful digital services together in one place — with space to learn, collaborate and move forward.</p></div>
-      <div class="about-grid">
-        <article class="glass about-main"><div class="abstract-lines"></div><span class="card-kicker">OUR PURPOSE</span><h3>One network.<br>Many possibilities.</h3><p>We believe a strong digital community is more than a group chat. It is people sharing knowledge, creating useful tools and helping each other grow.</p><a href="#join" class="text-link">Become part of it <span>↗</span></a></article>
-        <article class="glass value-card"><span class="value-symbol purple">✧</span><h3>Innovation</h3><p>Explore ideas, experiments and new ways to make digital life better.</p></article>
-        <article class="glass value-card"><span class="value-symbol cyan">⌘</span><h3>Useful tools</h3><p>Discover practical Telegram bots and services built for the community.</p></article>
-        <article class="glass value-card"><span class="value-symbol pink">◎</span><h3>Community</h3><p>Connect with people, exchange ideas and make the network stronger.</p></article>
-      </div>
-    </section>
+<a class="logo" href="#home">
+<span class="logo-symbol">V</span>
+<span>VLR<span class="dim"> / NETWORK</span></span>
+</a>
 
-    <section class="section-wrap section-block" id="ecosystem">
-      <div class="section-heading"><div><span class="eyebrow">02 / THE ECOSYSTEM</span><h2>Tools that make<br><span class="gradient-text">things happen.</span></h2></div><p>Meet the VLR bot lineup. Open a bot to explore its features and get started on Telegram.</p></div>
-      <div class="bot-tabs"><button type="button" class="bot-tab" aria-pressed="true" data-bot="escrow">Escrow Bot</button><button type="button" class="bot-tab" aria-pressed="false" data-bot="converter">Converter Bot</button><button type="button" class="bot-tab" aria-pressed="false" data-bot="vote">Vote & Giveaway Bot</button><button type="button" class="bot-tab" aria-pressed="false" data-bot="help">Help Bot</button></div>
-        <article class="glass bot-panel" id="bot-escrow">
-          <div><h3>Escrow Bot</h3><p>Create deals in INR, crypto or TON, with the bot and an admin as the middle step.</p><a class="button button-primary" data-link="escrow" href="https://t.me/vlrescrowbot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
-          <div class="bot-demo"><small>EXAMPLE</small><ul><li>Deal amount entered</li><li>Buyer and seller confirm</li><li>Release status shown</li></ul></div>
-        </article>
-        <article class="glass bot-panel" id="bot-converter" hidden>
-          <div><h3>Converter Bot</h3><p>Converts amounts sent in private chats or groups, and detects them automatically.</p><a class="button button-primary" data-link="converter" href="https://t.me/vlrconvbot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
-          <div class="bot-demo"><small>EXAMPLE</small><ul><li>500rs · 1gram · 10 ton</li><li>2 eth to btc</li><li>50 stars</li></ul></div>
-        </article>
-        <article class="glass bot-panel" id="bot-vote" hidden>
-          <div><h3>Vote & Giveaway Bot</h3><p>Create vote posts and giveaways, and view them under My Giveaways.</p><a class="button button-primary" data-link="vote" href="https://t.me/vlrvotebot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
-          <div class="bot-demo"><small>EXAMPLE</small><ul><li>New Giveaway</li><li>Entries collected</li><li>Winner selected</li></ul></div>
-        </article>
-        <article class="glass bot-panel" id="bot-help" hidden>
-          <div><h3>Help Bot</h3><p>Raise a ticket and talk to admins.</p><a class="button button-primary" data-link="help" href="https://t.me/vlrhelpbot" target="_blank" rel="noreferrer">Open Bot <span>↗</span></a></div>
-          <div class="bot-demo"><small>EXAMPLE</small><ul><li>Ticket created</li><li>Admin replies</li><li>Ticket resolved</li></ul></div>
-        </article>
-    </section>
+<nav id="nav">
+<a href="#systems">SYSTEMS</a>
+<a href="#protocol">PROTOCOL</a>
+<a href="#community">COMMUNITY</a>
+<a href="#membership">MEMBERSHIP</a>
+<a href="#contact">CONTACT</a>
+</nav>
 
-    <section class="section-wrap section-block" id="updates">
-      <div class="section-heading"><div><span class="eyebrow">03 / TRANSMISSIONS</span><h2>What’s happening<br><span class="gradient-text">inside VLR.</span></h2></div><p>News, releases and important notices from the network. Replace these sample entries with your real announcements.</p></div>
-      <div class="updates-layout">
-        <article class="glass featured-update"><span class="update-label"><i class="live-dot"></i> NETWORK UPDATE</span><div class="update-art"><span>VLR<span>_</span></span><div class="update-ring"></div></div><div class="update-meta"><span>ANNOUNCEMENT</span><span>PINNED</span></div><h3>Welcome to the VLR Network</h3><p>Your central place for community news, services and upcoming releases.</p><a data-link="announcements" href="https://t.me/your_announcement_channel" target="_blank" rel="noreferrer" class="text-link">View Telegram announcements ↗</a></article>
-        <div class="update-list">
-          <article class="glass update-row"><span class="update-number">01</span><div><span class="update-meta">PRODUCT • COMING SOON</span><h3>New tools and improvements</h3><p>Follow the announcement channel for release notes.</p></div><span class="row-arrow">↗</span></article>
-          <article class="glass update-row"><span class="update-number">02</span><div><span class="update-meta">COMMUNITY • ONGOING</span><h3>Join the conversation</h3><p>Meet the community and share your ideas.</p></div><span class="row-arrow">↗</span></article>
-          <article class="glass update-row"><span class="update-number">03</span><div><span class="update-meta">NETWORK • UPDATES</span><h3>Stay in the loop</h3><p>Important notices are shared through official channels.</p></div><span class="row-arrow">↗</span></article>
-        </div>
-      </div>
-    </section>
+<div class="nav-right">
+<span class="online"><i></i> NETWORK LIVE</span>
+<a class="join small" href="https://t.me/REPLACE_WITH_COMMUNITY" target="_blank" rel="noreferrer">JOIN VLR ↗</a>
+</div>
 
-    <section class="section-wrap premium-section" id="premium">
-      <div class="premium-orb"></div><div class="premium-copy"><span class="eyebrow">04 / VLR PLUS</span><h2>Go beyond<br><span class="gradient-text">the ordinary.</span></h2><p>Get closer to the network with an optional premium experience. Membership benefits and pricing will be announced through official VLR channels.</p><ul><li>✦ &nbsp; Exclusive community perks</li><li>✦ &nbsp; Early access to selected releases</li><li>✦ &nbsp; Premium member recognition</li><li>✦ &nbsp; Priority support, where available</li></ul><a data-link="premium" href="https://t.me/your_support" target="_blank" rel="noreferrer" class="button button-primary">Explore premium <span>↗</span></a><small class="disclaimer">No wallet connection required. Avoid unofficial payment links.</small></div>
-      <div class="premium-card glass"><div class="premium-card-top"><span>VLR</span><span class="premium-star">✦</span></div><div class="premium-emblem">VLR</div><div class="premium-card-bottom"><strong>NETWORK / PLUS</strong><span>MEMBERSHIP ACCESS</span></div><div class="card-shine"></div></div>
-    </section>
+<button class="hamb" aria-label="Open navigation">☰</button>
 
-    <section class="section-wrap section-block" id="team">
-      <div class="section-heading"><div><span class="eyebrow">05 / THE PEOPLE</span><h2>Meet the minds<br><span class="gradient-text">behind the network.</span></h2></div><p>Real people make the network. Add your official team members and their public contact links here.</p></div>
-      <div class="team-grid">
-        <article class="glass team-card"><div class="team-avatar avatar-v">V</div><h3>Founder</h3><p>Founder & Network Lead</p><a data-link="founder" href="https://t.me/your_founder" target="_blank" rel="noreferrer">Telegram ↗</a></article>
-        <article class="glass team-card"><div class="team-avatar avatar-a">A</div><h3>Administrator</h3><p>Community Operations</p><a data-link="admin" href="https://t.me/your_admin" target="_blank" rel="noreferrer">Telegram ↗</a></article>
-        <article class="glass team-card"><div class="team-avatar avatar-d">D</div><h3>Development</h3><p>Tools & Engineering</p><a data-link="developer" href="https://t.me/your_developer" target="_blank" rel="noreferrer">Telegram ↗</a></article>
-      </div>
-      <p class="micro-note center-note">Team titles are placeholders — replace them with confirmed names and roles.</p>
-    </section>
+</header>
 
-    <section class="section-wrap section-block faq-section" id="faq">
-      <div class="section-heading"><div><span class="eyebrow">06 / NEED TO KNOW</span><h2>Questions?<br><span class="gradient-text">We’ve got you.</span></h2></div><p>Quick answers to common questions about VLR Network and its services.</p></div>
-      <div class="faq-list">
-        <details class="glass faq-item" open><summary>What is VLR Network?<span>+</span></summary><p>VLR Network is a digital community and ecosystem featuring community spaces, Telegram bots and related services.</p></details>
-        <details class="glass faq-item"><summary>How do I join the community?<span>+</span></summary><p>Use the Join VLR button on this website to open the official Telegram community. Make sure you are using the verified link.</p></details>
-        <details class="glass faq-item"><summary>Are VLR bots free to use?<span>+</span></summary><p>Availability and pricing may differ by bot or feature. Check each bot’s official Telegram description for current details.</p></details>
-        <details class="glass faq-item"><summary>How does premium membership work?<span>+</span></summary><p>Premium details will be published through official VLR channels. This website does not connect to a crypto wallet or request seed phrases.</p></details>
-        <details class="glass faq-item"><summary>How can I contact the team?<span>+</span></summary><p>Use the official support link in the contact section. For business enquiries, include a clear subject and a way to reply.</p></details>
-      </div>
-    </section>
+<main id="home">
 
-    <section class="section-wrap contact-section" id="contact">
-      <div class="contact-panel glass"><div><span class="eyebrow">07 / OPEN CHANNEL</span><h2>Let’s build<br><span class="gradient-text">something together.</span></h2><p>Questions, ideas, support or partnerships? Reach out through the official VLR channels.</p></div><div class="contact-actions"><a data-link="support" href="https://t.me/your_support" target="_blank" rel="noreferrer" class="button button-primary">Contact on Telegram ↗</a><a data-link="email" href="mailto:hello@vlrnetwork.example" class="button button-ghost">Business email ↗</a></div><div class="contact-decoration">VLR<span>_</span></div></div>
-    </section>
-  </main>
+<!-- HERO -->
 
-  <footer class="site-footer section-wrap">
-    <a class="brand" href="#home"><span class="brand-mark">V</span><span>VLR<span class="brand-muted"> NETWORK</span></span></a>
-    <span class="footer-copy">© <span id="year"></span> VLR Network. Built for the community.</span>
-    <div class="footer-links"><a data-link="telegram" href="https://t.me/your_community" target="_blank" rel="noreferrer">Telegram ↗</a><a href="#contact">Contact</a><a href="#home">Back to top ↑</a></div>
-  </footer>
-  <script src="config.js"></script>
-  <script src="script.js"></script>
+<section class="hero wrap">
+
+<div class="hero-kicker">
+<span class="pulse"></span>
+INDEPENDENT TELEGRAM ECOSYSTEM
+<span class="kicker-line"></span>
+2026 / VLR
+</div>
+
+<div class="hero-title">
+
+<h1>
+<span>MOVE</span>
+<span>VALUE</span>
+<span class="stroke">WITHOUT</span>
+<span class="cyan">PERMISSION.</span>
+</h1>
+
+<div class="hero-side">
+<div class="orbital">
+
+<div class="orbit o1"></div>
+<div class="orbit o2"></div>
+<div class="orbit o3"></div>
+
+<div class="orb-core">
+VLR
+<small>NETWORK</small>
+</div>
+
+<b class="orbit-label l1">TRUST / 01</b>
+<b class="orbit-label l2">TOOLS / 07</b>
+
+</div>
+
+<span class="vertical-note">BUILT FOR THE UNFOLDING WEB ———</span>
+</div>
+
+</div>
+
+<div class="hero-bottom">
+
+<p>
+A connected network of Telegram tools for protected deals,
+session operations, conversion and community coordination.
+</p>
+
+<div class="hero-ctas">
+<a class="join" href="https://t.me/REPLACE_WITH_COMMUNITY" target="_blank" rel="noreferrer">
+JOIN THE VLR COMMUNITY <span>↗</span>
+</a>
+
+<a class="text-cta" href="#systems">EXPLORE THE SYSTEM ↓</a>
+</div>
+
+</div>
+
+<div class="hero-foot">
+<span>SECURITY-MINDED BY DESIGN</span>
+<span>SCROLL TO DISCOVER</span>
+<span>INDIA / GLOBAL</span>
+</div>
+
+</section>
+
+<!-- MARQUEE -->
+
+<div class="marquee">
+<div class="marquee-track">
+
+<span>ESCROW WITHOUT FRICTION</span><b>✳</b>
+<span>SESSION CONTROL</span><b>✳</b>
+<span>REAL-TIME CONVERSION</span><b>✳</b>
+<span>COMMUNITY POWER</span><b>✳</b>
+
+<span>ESCROW WITHOUT FRICTION</span><b>✳</b>
+<span>SESSION CONTROL</span><b>✳</b>
+<span>REAL-TIME CONVERSION</span><b>✳</b>
+<span>COMMUNITY POWER</span><b>✳</b>
+
+</div>
+</div>
+
+<!-- ABOUT -->
+
+<section class="intro wrap reveal" id="about">
+
+<div class="section-index">01 / THE NETWORK</div>
+
+<div class="intro-content">
+
+<h2>WHERE TRUST<br>BECOMES <em>INFRASTRUCTURE.</em></h2>
+
+<p>
+VLR is the layer between intent and action.
+A private network of Telegram-first tools that makes complex
+digital operations easier to navigate — with clear flows,
+visible states and community support.
+</p>
+
+<div class="metrics">
+
+<div>
+<strong>07</strong>
+<small>CORE SERVICES</small>
+</div>
+
+<div>
+<strong>24/7</strong>
+<small>NETWORK PULSE</small>
+</div>
+
+<div>
+<strong>01</strong>
+<small>CONNECTED COMMUNITY</small>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- BOT COMMAND CENTER -->
+
+<section class="systems wrap reveal" id="systems">
+
+<div class="section-top">
+
+<div>
+<div class="section-index">02 / BOT COMMAND CENTER</div>
+<h2>SEVEN TOOLS.<br><em>ONE NETWORK.</em></h2>
+</div>
+
+<p>
+Choose a module. The live panel changes with it — inspect its
+purpose, try a safe demo interaction or open the real Telegram bot.
+</p>
+
+</div>
+
+<div class="command-shell">
+
+<div class="tab-rail" role="tablist" aria-label="VLR bot modules">
+
+<button class="bot-tab active" data-tab="escrow" role="tab" aria-selected="true">
+01 <span>ESCROW</span>
+</button>
+
+<button class="bot-tab" data-tab="otp" role="tab" aria-selected="false">
+02 <span>ACCOUNT / OTP</span>
+</button>
+
+<button class="bot-tab" data-tab="convert" role="tab" aria-selected="false">
+03 <span>CONVERT</span>
+</button>
+
+<button class="bot-tab" data-tab="session" role="tab" aria-selected="false">
+04 <span>SESSION FLEET</span>
+</button>
+
+<button class="bot-tab" data-tab="vote" role="tab" aria-selected="false">
+05 <span>VOTE / GIVEAWAY</span>
+</button>
+
+<button class="bot-tab" data-tab="help" role="tab" aria-selected="false">
+06 <span>HELP DESK</span>
+</button>
+
+<button class="bot-tab" data-tab="ads" role="tab" aria-selected="false">
+07 <span>ADS MANAGER</span>
+</button>
+
+</div>
+
+<article class="module-panel">
+
+<div class="panel-head">
+<span>
+<i class="pulse"></i>
+MARKET PULSE / <b id="module-code">AE-X / 0001</b>
+</span>
+<span id="module-status">SYSTEM READY</span>
+</div>
+
+<div class="panel-body">
+
+<div class="module-copy">
+
+<div class="micro-label">
+ACTIVE MODULE <span id="module-category">/ PROTECTED TRANSACTIONS</span>
+</div>
+
+<h3 id="module-title">Escrow Bot</h3>
+
+<p id="module-description">
+Create a deal with a clear process for both sides.
+Support for INR, crypto and TON-based exchanges.
+</p>
+
+<div class="command-line">
+<code id="command-text">/escrow create</code>
+<button id="copy-command" aria-label="Copy command" title="Copy command">▢</button>
+</div>
+
+<div class="module-foot">
+
+<span id="module-stat">↗ DEAL FLOW / INITIATE → LOCK → RELEASE</span>
+
+<a id="open-bot" href="https://t.me/vlrescrowbot" target="_blank" rel="noreferrer">
+OPEN BOT ↗
+</a>
+
+</div>
+
+</div>
+
+<div class="module-visual" id="module-visual">
+
+<div class="visual-grid"></div>
+<div class="visual-orbit orbit-a"></div>
+<div class="visual-orbit orbit-b"></div>
+
+<div class="visual-core">
+<span id="visual-number">01</span>
+<small id="visual-label">VALUE LOCKED</small>
+</div>
+
+<div class="visual-caption">
+<span>PROTOCOL / ACTIVE</span>
+<span>VLR NODE</span>
+</div>
+
+<div class="demo-widget" id="demo-widget">
+
+<div class="demo-title">
+DEAL STATUS
+<span class="status-pill">DEMO</span>
+</div>
+
+<div class="deal-line">
+<span>BUYER CONFIRMATION</span>
+<b class="ok">READY</b>
+</div>
+
+<div class="deal-line">
+<span>SELLER CONFIRMATION</span>
+<b>WAITING</b>
+</div>
+
+<div class="deal-line">
+<span>FUNDS</span>
+<b>LOCKED / SIMULATED</b>
+</div>
+
+<button class="demo-action" id="demo-action">
+RUN DEAL SIMULATION ↗
+</button>
+
+</div>
+
+</div>
+
+</div>
+</article>
+
+<div class="panel-note">
+<span>INTERACTIVE MODULE PREVIEW</span>
+<span>DEMO DATA — NOT A LIVE TRANSACTION OR ACCOUNT CHECK</span>
+</div>
+
+</div>
+</section>
+
+<!-- ESCROW PROTOCOL -->
+
+<section class="protocol wrap reveal" id="protocol">
+
+<div class="section-index">03 / ESCROW PROTOCOL</div>
+
+<div class="protocol-head">
+
+<h2>THE DEAL<br>IS THE <em>DESIGN.</em></h2>
+
+<div>
+<p>
+A simple, visible transaction journey. The public site explains
+the flow; actual deal creation and settlement happen only inside
+the official escrow bot.
+</p>
+
+<a class="join" href="https://t.me/vlrescrowbot" target="_blank" rel="noreferrer">
+START WITH ESCROW ↗
+</a>
+</div>
+
+</div>
+
+<div class="steps">
+
+<div class="step">
+<span>01 / INITIATE</span>
+<div class="step-icon">↗</div>
+<h3>Enter the room.</h3>
+<p>
+Both parties agree on the deal terms and open a protected
+transaction flow.
+</p>
+</div>
+
+<div class="step">
+<span>02 / CONFIRM</span>
+<div class="step-icon">◉</div>
+<h3>Verify the details.</h3>
+<p>
+Review amount, asset, counterparties and conditions before proceeding.
+</p>
+</div>
+
+<div class="step">
+<span>03 / RELEASE</span>
+<div class="step-icon">✳</div>
+<h3>Complete the handoff.</h3>
+<p>
+Follow the bot’s confirmation process and retain the transaction record.
+</p>
+</div>
+
+</div>
+
+<div class="protocol-status">
+<span><i class="pulse"></i> PROTOCOL STATUS: BOT-OPERATED</span>
+<button id="escrow-sim">RUN A SAFE SIMULATION ↗</button>
+</div>
+
+</section>
+
+<!-- COMMUNITY -->
+
+<section class="community wrap reveal" id="community">
+
+<div class="section-index">04 / COMMUNITY SIGNAL</div>
+
+<div class="community-layout">
+
+<div>
+
+<h2>PEOPLE<br>IN <em>SYNC.</em></h2>
+
+<p>
+Get updates, ask for help, discover tools and stay connected
+with the VLR community.
+</p>
+
+<a class="join" href="https://t.me/REPLACE_WITH_COMMUNITY" target="_blank" rel="noreferrer">
+ENTER THE COMMUNITY ↗
+</a>
+
+<div class="community-stats">
+
+<div>
+<b>07</b>
+<small>BOT SERVICES</small>
+</div>
+
+<div>
+<b>24/7</b>
+<small>SUPPORT CHANNEL</small>
+</div>
+
+</div>
+
+</div>
+
+<div class="activity-console">
+
+<div class="console-head">
+<span><i class="pulse"></i> NETWORK ACTIVITY</span>
+<span>DEMO FEED</span>
+</div>
+
+<div class="activity">
+<i class="activity-dot mint"></i>
+<div>
+<b>ESCROW MODULE</b>
+<p>Protected deal workflow available</p>
+</div>
+<time>LIVE</time>
+</div>
+
+<div class="activity">
+<i class="activity-dot blue"></i>
+<div>
+<b>CONVERT BOT</b>
+<p>Group and private conversion commands</p>
+</div>
+<time>READY</time>
+</div>
+
+<div class="activity">
+<i class="activity-dot violet"></i>
+<div>
+<b>GIVEAWAY ENGINE</b>
+<p>Automated giveaway and vote posts</p>
+</div>
+<time>READY</time>
+</div>
+
+<div class="activity">
+<i class="activity-dot orange"></i>
+<div>
+<b>HELP DESK</b>
+<p>Ticket-based admin support</p>
+</div>
+<time>OPEN</time>
+</div>
+
+<div class="console-bottom">
+FEED PREVIEW / CONNECT TELEGRAM FOR LIVE UPDATES
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PREMIUM -->
+
+<section class="membership wrap reveal" id="membership">
+
+<div class="membership-card">
+
+<div>
+
+<div class="section-index">05 / VLR ACCESS</div>
+
+<h2>MORE ACCESS.<br><em>MORE CONTROL.</em></h2>
+
+<p>
+Explore premium options, service availability and member benefits
+through official VLR support. No wallet connection is required
+on this website.
+</p>
+
+<a class="join" href="https://t.me/vlrhelpbot" target="_blank" rel="noreferrer">
+ASK ABOUT PREMIUM ↗
+</a>
+
+</div>
+
+<div class="membership-art">
+
+<div class="membership-ring"></div>
+
+<div class="membership-stamp">
+VLR
+<small>NETWORK / PLUS</small>
+</div>
+
+<span>MEMBER ACCESS / 2026</span>
+
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact wrap reveal" id="contact">
+
+<div class="section-index">06 / DIRECT LINE</div>
+
+<div class="contact-row">
+
+<h2>NEED A HAND?<br><em>OPEN A TICKET.</em></h2>
+
+<div>
+<p>
+Talk to the VLR admins through the support bot. Share the issue,
+follow your ticket and get help in one place.
+</p>
+
+<a class="join" href="https://t.me/vlrhelpbot" target="_blank" rel="noreferrer">
+OPEN VLR SUPPORT ↗
+</a>
+</div>
+
+</div>
+
+<div class="footer-links">
+
+<a href="https://t.me/REPLACE_WITH_COMMUNITY" target="_blank" rel="noreferrer">
+MAIN COMMUNITY ↗
+</a>
+
+<a href="https://t.me/vlrhelpbot" target="_blank" rel="noreferrer">
+SUPPORT ↗
+</a>
+
+<a href="https://t.me/vlradsbot" target="_blank" rel="noreferrer">
+ADS MANAGER ↗
+</a>
+
+<span>© <span id="year"></span> VLR NETWORK</span>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- TOAST -->
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- DEMO MODAL -->
+
+<div class="modal-backdrop" id="modal" aria-hidden="true">
+
+<div class="modal">
+
+<button class="modal-close" id="modal-close" aria-label="Close">×</button>
+
+<div class="section-index">VLR / SAFE DEMO</div>
+
+<h3 id="modal-title">Simulation complete</h3>
+
+<p id="modal-copy">
+This is a local interface demo. No funds, accounts or Telegram data were accessed.
+</p>
+
+<div class="modal-state">
+<i class="pulse"></i>
+<span id="modal-state">DEMO COMPLETE — NO LIVE ACTION TAKEN</span>
+</div>
+
+<button class="join" id="modal-ok">GOT IT</button>
+
+</div>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
 </body>
 </html>
