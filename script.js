@@ -21,3 +21,8 @@ document.querySelectorAll("[data-link]").forEach(anchor => {
   const key = anchor.dataset.link;
   if (config.links?.[key]) anchor.href = config.links[key];
 });
+
+document.querySelectorAll(".bot-tab").forEach(tab => tab.addEventListener("click", () => {
+  document.querySelectorAll(".bot-tab").forEach(t => t.setAttribute("aria-pressed", String(t === tab)));
+  document.querySelectorAll(".bot-panel").forEach(panel => panel.hidden = panel.id !== "bot-" + tab.dataset.bot);
+}));
